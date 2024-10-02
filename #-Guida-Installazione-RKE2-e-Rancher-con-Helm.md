@@ -156,11 +156,11 @@ curl -sfL https://get.rke2.io | INSTALL_RKE2_TYPE="agent" sh -
 sudo mkdir -p /etc/rancher/rke2
 ```
 
-3. Configurare l'agent:
+3. Configurare esempio l'agent:
 ```bash
 cat <<EOF | sudo tee /etc/rancher/rke2/config.yaml
-server: https://<IP-MASTER>:9345
-token: <TOKEN-FROM-MASTER>
+server: https://192.168.1.10:9345
+token: K10a9f96a40e4a8ab1b0289e9e0e59d95c6468897948eb4bea4b41af4d65e44f121::server:df88731f98cc95021c875
 EOF
 ```
 
